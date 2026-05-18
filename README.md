@@ -1,16 +1,45 @@
-## Hi there 👋
+# Hi, I'm Hyunjin 👋
 
-<!--
-**PineTree365/PineTree365** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student at UVic interested in software engineering, graphics programming, and web development.
 
-Here are some ideas to get you started:
+## Current Focus
+- Organizing GitHub portfolio
+- Building personal projects
+- Preparing for software engineering co-op opportunities
+- Learning systems and graphics programming
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+- Python
+- C
+- JavaScript
+- HTML / CSS / WebGL
+- Git
+- REST APIs
+
+## Featured Projects
+
+### Momentum Dashboard App
+Browser dashboard with weather API, to-do lists, local storage, and dynamic UI.
+
+### WebGL Animation Engine
+WebGL-based animation project using hierarchical transformations and procedural textures.
+
+### KakaoTalk UI Clone
+Frontend clone project reproducing KakaoTalk interface interactions.
+
+## Currently Learning
+- Computer Graphics
+- Systems Programming
+- Web Development
+- Data & AI
+
+## Roadmap
+- Improve GitHub repositories
+- Build portfolio website
+- Upload more polished projects
+- Contribute to larger software projects
+
+## Contact
+- LinkedIn
+- GitHub
+- Email
